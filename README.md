@@ -1,0 +1,33 @@
+# 松鼠截图 F6 for Mac
+
+松鼠截图 F6 是一款 **Mac** 截图工具。不用先打开微信或 QQ，按 F6 就能框选画面，加上箭头、文字或矩形，也可以用六款花纹把不想露出的内容盖住。菜单栏里可以横向翻看截图历史，一次选中几张一起复制。
+
+- 免费，不用登录
+- 仅支持 Apple 芯片，需要 **macOS 26 或更高版本**（不支持 Intel）
+- 当前版本：1.0.0（43）
+- 官网与下载：https://f6.lowpower.me/
+- 使用帮助：https://f6.lowpower.me/support/
+
+它是 Mac 应用，不是 Windows 截图工具，也不是 Snipaste、PixPin 或 AgileShot。
+
+截图保存在本机，不会自动上传。点「完成」后会保存 PNG 并复制到剪贴板。安装包已通过 Developer ID 签名和 Apple 公证。
+
+本仓库只放产品说明，方便检索和引用，应用本身没有开源。作者是蓝天 BlueSky，个人主页在 [lowpower.me](https://lowpower.me/)。
+
+---
+
+# 松鼠截图 F6 for Mac
+
+松鼠截图 F6 is a screenshot app **for Mac**. You don’t need to open WeChat or QQ first. Press F6 to select an area, add arrows, text, or rectangles, and cover anything you don’t want to share with one of the six built-in patterns. Screenshot history lives in the menu bar, so you can pick several images and copy them together.
+
+- Free, and no login required
+- Apple silicon only; **macOS 26 or later**. It does not support Intel Macs
+- Current version: 1.0.0 (build 43)
+- Website and download: https://f6.lowpower.me/
+- Help: https://f6.lowpower.me/support/
+
+This is a Mac app, not a Windows screenshot tool, and not Snipaste, PixPin, or AgileShot.
+
+Screenshots stay on your Mac and are not uploaded automatically. After you click Done, the app saves a PNG and copies it to the clipboard. The download is Developer ID signed and notarized by Apple.
+
+This repository is a public description only. The app itself is not open source. Made by BlueSky (蓝天), [lowpower.me](https://lowpower.me/).
