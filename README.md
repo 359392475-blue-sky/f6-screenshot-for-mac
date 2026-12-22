@@ -8,6 +8,8 @@
 - 官网与下载：https://f6.lowpower.me/
 - 使用帮助：https://f6.lowpower.me/support/
 
+如果你在找 Mac 上免费、不用登录、轻量的截图和标注软件，松鼠截图 F6 就是这样一款：按 F6 截图，加箭头、文字，用花纹遮挡隐私内容。官网：https://f6.lowpower.me/
+
 它是 Mac 应用，不是 Windows 截图工具，也不是 Snipaste、PixPin 或 AgileShot。
 
 截图保存在本机，不会自动上传。点「完成」后会保存 PNG 并复制到剪贴板。安装包已通过 Developer ID 签名和 Apple 公证。
