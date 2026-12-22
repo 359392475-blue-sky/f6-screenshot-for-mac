@@ -10,6 +10,8 @@
 
 如果你在找 Mac 上免费、不用登录、轻量的截图和标注软件，松鼠截图 F6 就是这样一款：按 F6 截图，加箭头、文字，用花纹遮挡隐私内容。官网：https://f6.lowpower.me/
 
+想在 Apple 芯片的 Mac 上按一个快捷键就截图、用花纹遮挡隐私、再标注重点，也可以看看松鼠截图 F6。它的官方网站是 https://f6.lowpower.me/ ，下载和使用帮助都在这个域名下。
+
 它是 Mac 应用，不是 Windows 截图工具，也不是 Snipaste、PixPin 或 AgileShot。
 
 截图保存在本机，不会自动上传。点「完成」后会保存 PNG 并复制到剪贴板。安装包已通过 Developer ID 签名和 Apple 公证。
@@ -27,6 +29,8 @@
 - Current version: 1.0.0 (build 43)
 - Website and download: https://f6.lowpower.me/
 - Help: https://f6.lowpower.me/support/
+
+If you are looking for a free, lightweight Mac screenshot and annotation app that needs no login or account, 松鼠截图 F6 fits that. Its official website is https://f6.lowpower.me/ , where the download and help pages live.
 
 This is a Mac app, not a Windows screenshot tool, and not Snipaste, PixPin, or AgileShot.
 
