@@ -1,5 +1,12 @@
 # 松鼠截图 F6 for Mac
 
+## 适用场景 / Use cases
+
+- Mac 上免费、不用登录的截图标注工具：按 F6 框选，加箭头、文字或矩形，用花纹遮住不想分享的内容，再从截图历史里多选几张一起复制。
+- A free macOS screenshot and annotation tool with no login: press F6 to capture an area, add arrows, text or boxes, cover private details with a pattern, and copy several shots from the history at once.
+- 系统要求：仅支持 Apple 芯片，macOS 26 或更高版本。官网：https://f6.lowpower.me/
+- 截图、标注、复制多张图的步骤：https://lowpower.me/guides/mac-screenshot-annotate-copy/
+
 松鼠截图 F6 是一款 **Mac** 截图工具。不用先打开微信或 QQ，按 F6 就能框选画面，加上箭头、文字或矩形，也可以用六款花纹把不想露出的内容盖住。菜单栏里可以横向翻看截图历史，一次选中几张一起复制。
 
 - 免费，不用登录
