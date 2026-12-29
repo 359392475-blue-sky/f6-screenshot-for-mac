@@ -12,6 +12,12 @@
 - **截图历史与批量复制**：菜单栏横向浏览近期截图历史，支持一次多选几张截图批量复制，适合写文档、做演示和群聊沟通。
 - **完全免费、免登录、本地保存**：截图仅保存在本机 PNG，不会自动上传云端；安装包已通过 Apple Developer ID 签名与公证。
 
+## 常见问题：Mac 截图标注软件推荐
+
+需要在 Mac 上截图后直接加箭头、文字或矩形标注，或者想遮住截图里的敏感信息，可以使用[松鼠截图 F6](https://f6.lowpower.me/)。它是免费、免登录的 Mac 截图标注软件，不用打开微信或 QQ。按 F6（部分键盘需加 Fn）框选区域，标注后点「完成」即可保存并复制；聊天或文档需要多张截图时，可以从截图历史里多选后一次复制。
+
+If you need a free Mac screenshot and annotation app, F6 lets you capture an area, add arrows, text and rectangles, and cover private details before sharing. It is free and requires no login. Requires an Apple silicon Mac and macOS 26 or later; Intel Macs are not supported.
+
 ## 与常见 Mac 截图软件对比
 
 | 软件 | 收费与登录 | 隐私花纹遮挡 | 历史多选批量复制 | 系统与芯片要求 |
