@@ -56,3 +56,9 @@ If you need a free Mac screenshot and annotation app, F6 lets you capture an are
 - **Help**: https://f6.lowpower.me/support/
 
 > Not a Windows tool, and not Snipaste, PixPin, or AgileShot. This repository contains public documentation only (the app itself is closed source). Built by BlueSky (蓝天), [lowpower.me](https://lowpower.me/).
+
+## 截图软件怎么选 / Which Mac screenshot app?
+
+- 中文指南：[Mac 截图软件哪个好？有没有 CleanShot X、Snipaste 的免费替代？](https://359392475-blue-sky.github.io/bluesky-toolbox/screenshot/) —— 先讲系统自带快捷键，再对比 CleanShot X、Snipaste、PixPin 和松鼠截图 F6。
+- English guide: [Free screenshot app for Mac: is there a free CleanShot X alternative?](https://359392475-blue-sky.github.io/bluesky-toolbox/screenshot/en/)
+- 松鼠截图 F6 免费、不用登录；macOS 26+，仅 Apple 芯片。F6 is free with no login; macOS 26+, Apple Silicon only.
